@@ -6,3 +6,63 @@
 .branddrop{width:20px;height:28px}.profilelink{margin-left:16px}.contactsection a.contactsocial{display:block;font-size:13px;margin-top:14px;color:#e6c8d1}
 
 @media(max-width:760px){.scienceflow text{font-size:17px}.scienceflow text[y="190"]{font-size:20px}.scienceflow text[y="209"]{font-size:14px}.scienceflow text[y="343"]{font-size:16px}}
+
+/* Team portraits, including the rotating homepage selection */
+.teamintro { padding: 40px 0 30px; margin-bottom: 20px; }
+.teamintro h1 { margin-bottom: 14px; }
+.teamintro .lead { margin: 0; text-wrap: pretty; }
+.teamgrid { padding-top: 10px; row-gap: 38px; }
+.teamgrid .person { display: flex; flex-direction: column; min-width: 0; }
+.personname { text-wrap: balance; overflow-wrap: anywhere; }
+.personlinks { margin-top: auto; }
+.person .headshot, .portraitstrip .headshot {
+  display: block; overflow: hidden; aspect-ratio: 4 / 5;
+  margin: 0 0 14px; background: var(--wash);
+}
+.portraitstrip .headshot { margin-bottom: 10px; }
+.headshot img {
+  display: block; width: 100%; height: 100%; object-fit: cover;
+  margin: 0; object-position: center 30%;
+  filter: saturate(.76) brightness(var(--light,1));
+}
+.headshot img[src$="/cl.png"] { transform: scale(1.05); transform-origin: 50% 15%; }
+.headshot img[src$="/cl2.jpeg"] { transform: scale(1.45); transform-origin: 62% 27%; }
+.headshot img[src$="/ta.jpg"] { --light: 1.09; }
+.headshot img[src$="/cl3_cara.jpeg"] { transform: scale(1.29); transform-origin: 70% 53%; }
+.headshot img[src$="/phd.jpg"] { --light: 1.06; }
+.headshot img[src$="/postdoc.jpg"] { --light: 1.05; }
+
+/* Team enquiries */
+.join { margin-top: 0; padding: 42px 0; background: #4f2134; color: white; }
+.join .wrap { display: flex; gap: 32px; justify-content: space-between; align-items: center; }
+.join h2 { font-size: 30px; letter-spacing: -.8px; margin-bottom: 8px; }
+.join p { margin: 0; max-width: 62ch; color: #f5eaf0; text-wrap: pretty; }
+.join .button {
+  background: white; color: #4f2134; padding: 11px 21px; text-decoration: none;
+  font-weight: 600; white-space: nowrap; flex-shrink: 0;
+}
+.join .button:hover { background: #f5eaf0; text-decoration: underline; }
+.join .button:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+
+/* Reserve a stable space for each partner mark. */
+.supportsection .logos {
+  display: grid; grid-template-columns: 1.1fr 1.1fr 1fr .55fr 1.1fr;
+  max-width: 1110px; gap: clamp(22px, 4vw, 58px); margin: 24px auto 0;
+}
+.supportsection .logos img { width: 100%; max-width: 100%; height: 62px; object-fit: contain; }
+@media (max-width: 760px) {
+  .teamintro { padding: 26px 0 20px; margin-bottom: 0; }
+  .teamintro h1 { margin-bottom: 10px; }
+  .teamintro .lead { font-size: 17px; line-height: 1.45; }
+  .teamgrid { padding: 24px 0 36px; row-gap: 28px; }
+  .person .headshot { margin-bottom: 11px; }
+  .personlinks .textlink { font-size: 13px; display: inline-block; padding: 4px 0; }
+  .personlinks .profilelink { margin-left: 12px; }
+  .join { padding: 30px 0; }
+  .join .wrap { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .join h2 { font-size: 26px; }
+  .supportsection .logos { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 6%; }
+  .supportsection .logos img { width: 42%; max-width: 180px; height: 46px; }
+  .supportsection .logos img:nth-child(4) { width: 24%; }
+  .supportsection .logos img:nth-child(n+3) { max-width: 32%; }
+}
