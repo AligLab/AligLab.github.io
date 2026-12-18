@@ -33,7 +33,6 @@ if (preview) {
     { name: 'Cara Lange', title: 'Cara Lange, MD', role: 'Clinician Scientist', image: 'cl3_cara.jpeg' },
     { name: 'Tobias Perings', title: 'Tobias Perings, MSc', role: 'PhD Student', image: 'phd.jpg' },
     { name: 'Ngoc Khanh Tran', title: 'Ngoc Khanh Tran, PhD', role: 'Postdoctoral Researcher', image: 'postdoc.jpg' },
-    { name: 'Tanja Zamrik', title: 'Tanja Zamrik, MD', role: 'Senior Physician Scientist', image: 'sps.jpg' },
   ];
 
   // Fisher–Yates gives every member the same chance, without duplicates.
